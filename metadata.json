@@ -1,0 +1,8 @@
+{
+  "name": "Cadence Task Studio",
+  "description": "Full-stack productivity and task management dashboard backed by Express.js MVC and Supabase PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
