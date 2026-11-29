@@ -157,7 +157,6 @@ export function Topbar({
               }}
               onFocus={() => setSearchFocused(true)}
               placeholder="Search tasks..."
-              shortcutHint="⌘K"
               compact
             />
 
